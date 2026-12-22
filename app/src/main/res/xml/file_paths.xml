@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FileProvider untuk instal APK update (Fase 4 item 3): hanya
+     cache/updates/, tidak ada direktori lain yang diekspos. -->
+<paths>
+    <cache-path name="update" path="updates/" />
+</paths>
