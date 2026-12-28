@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Scrolling" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#78D8FF</item>
+        <item name="android:windowBackground">#070D16</item>
+        <item name="android:statusBarColor">#070D16</item>
+        <item name="android:navigationBarColor">#070D16</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Flavor TV (1.0.17): pintu masuk Leanback — tampilan sama,
+         hanya nama tema yang membedakan entry point TV. -->
+    <style name="Theme.Scrolling.Leanback" parent="Theme.Scrolling" />
+</resources>
